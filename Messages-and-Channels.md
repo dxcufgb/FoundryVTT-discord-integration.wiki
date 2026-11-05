@@ -8,7 +8,7 @@ The bot posts five types of message:
 | **restart** | A **restart window** is set (for example 04:00–04:15 every day). Downtime inside the window is reported calmly as a restart. If Foundry is still down when the window (plus a grace period) has passed, the bot raises ⚠️ *Foundry did not come back*. Optionally announces when the window opens. |
 | **world** | A world is launched (🌍 *World started*, with the world's title and game system), switched, or returned to the setup screen. |
 | **updates** | Foundry itself, an installed **system** or an installed **module** changes version (also newly installed and removed packages, if wanted). **Every update is announced exactly once**, even across bot restarts. |
-| **session** | A **campaign**'s world comes up (🎲 *The world is ready to join*, tagging the campaign's players), and 15 minutes before a planned session when that world is *not* running (⏰ tagging the DM). |
+| **session** | A **campaign**'s session is near and its world is up (🎲 *The world is ready to join*, tagging the campaign's players: when the world starts within 30 minutes of a planned session or while it is under way, or 30 minutes before the session when the world is already open), and 15 minutes before a planned session when that world is *not* running (⏰ tagging the DM). |
 
 ## Where messages go
 
