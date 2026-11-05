@@ -19,7 +19,7 @@ On request (slash commands, nothing is posted automatically) the bot also looks 
 
 | Command | Who | What |
 | --- | --- | --- |
-| `/updates available [type]` | everyone | Newer Foundry builds (same major version and the next major version) and the newest system/module versions compatible with the installed Foundry. Only packages with an update are shown. |
+| `/updates available [type] [changes]` | everyone | Newer Foundry builds (same major version and the next major version) and the newest system/module versions compatible with the installed Foundry. Only packages with an update are shown. `changes:true` sends one message per update with the changelog of every version in between. |
 | `/updates compatibility [generation]` | everyone | Would the installed systems and modules work on the next major Foundry version (or the one given)? |
 | `/modules unused` | everyone | Installed modules that are not enabled in any world. |
 | `/modules usage [module]` | everyone | Active modules per world, or the worlds that use one module. |
