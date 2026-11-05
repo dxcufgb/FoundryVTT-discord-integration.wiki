@@ -22,7 +22,7 @@ Then open `https://<this machine>:8486/`.
 
 ## Certificate and security
 
-The page uses HTTPS with a self-signed certificate the bot makes once (`data/admin-tls.crt`), so the browser warns the first time; the login page offers the certificate for download so it can be trusted. Five wrong passwords lock an address out for five minutes.
+The page uses HTTPS with a self-signed certificate the bot makes once (`data/admin-tls.crt`), so the browser warns the first time; the login page offers the certificate for download so it can be trusted. Five wrong passwords lock an address out for five minutes. A plain `http://` request on the page's port is redirected to `https://` only for a host name the page accepts (`ADMIN_HOSTS`, `localhost`, this machine's names and addresses); any other name gets *400 use https://*.
 
 More options (own certificate, reverse proxy, extra host names) are in [`.env.example`](https://github.com/dxcufgb/FoundryVTT-discord-integration/blob/main/.env.example): `ADMIN_HOST`, `ADMIN_HOSTS`, `ADMIN_TLS`, `ADMIN_TLS_CERT`, `ADMIN_TLS_KEY`, `ADMIN_TRUST_PROXY`. See the [Configuration Reference](Configuration-Reference).
 
