@@ -37,6 +37,6 @@ These are **session** messages (see [Messages and Channels](Messages-and-Channel
 
 ## Planning polls
 
-`/planning-poll campaign` (the campaign's DM, members of the game master role set with `/gm-role`, or admins) picks up to 20 candidate dates and posts a poll tagging the DM and the players, who vote with one button per date (**Toggle all dates** votes for all). **Decide date** picks one of the dates with the most votes and a start time, then creates the Discord event and sets the campaign's next session as `/session set` does; **Delete poll** removes it. Open polls survive a bot restart.
+`/planning-poll campaign` (the campaign's DM, members of the game master role set with `/gm-role`, or admins) picks up to 20 candidate dates and posts a poll tagging the DM and the players, who vote with one button per date (**Toggle all dates** votes for all). **Decide date** picks one of the dates with the most votes and a start time, then creates the Discord event and sets the campaign's next session as `/session set` does; **Delete poll** removes it. **Edit dates** (the campaign's DM, game master role members and admins) adds dates to or removes dates from the open poll: a private menu shows the poll's dates already selected next to the upcoming days, with 1 to 20 dates kept. Votes for removed dates are dropped, and the poll message is updated without tagging anyone again. Open polls survive a bot restart.
 
 The [Admin Page](Admin-Page) also shows and sets each campaign's channel, voice channel, world, players and next session.
